@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Widget for Speedtest Tracker</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 4rem;
+    color: #1c1c1e; background: #ffffff;
+  }
+  h1 { font-size: 1.6rem; line-height: 1.3; }
+  h2 { font-size: 1.15rem; margin-top: 2.2rem; }
+  a { color: #0a66c2; }
+  .updated { color: #6e6e73; font-size: 0.9rem; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e5e5ea; background: #1c1c1e; }
+    a { color: #6cb2ff; }
+    .updated { color: #98989d; }
+  }
+</style>
+</head>
+<body>
+<h1>Widget for Speedtest Tracker — Privacy Policy</h1>
+<p class="updated">Last updated: 2026-07-05</p>
+
+<p>This policy covers the “Widget for Speedtest Tracker” mobile app for
+Android and iOS. The short version: <strong>the app collects nothing, and
+nothing ever leaves your control.</strong></p>
+
+<h2>Who we are</h2>
+<p>Widget for Speedtest Tracker is an open-source companion app for the
+self-hosted <a href="https://github.com/alexjustesen/speedtest-tracker">Speedtest
+Tracker</a> project. For privacy questions, email
+<a href="mailto:dev@lolalabs.io">dev@lolalabs.io</a> or open an issue on
+the <a href="https://github.com/JeisonSanches/speedtest-widget">GitHub
+repository</a>.</p>
+
+<h2>What we collect</h2>
+<p>Nothing. The app has no accounts, no analytics, no crash reporting, no
+advertising identifiers, and no servers of ours to send anything to.</p>
+
+<h2>What the app stores, and where</h2>
+<p>Everything the app knows stays on your device:</p>
+<ul>
+  <li><strong>Your server details</strong> (host, port) and display
+  preferences, in the app’s local storage.</li>
+  <li><strong>Your API token</strong>, in the platform keystore (Android
+  Keystore / iOS Keychain).</li>
+  <li><strong>The latest speedtest results</strong>, cached locally so the
+  home-screen widget can render them.</li>
+</ul>
+
+<h2>Where the app connects</h2>
+<p>The app talks to exactly one place: the Speedtest Tracker server
+<em>you</em> configure, using the API token <em>you</em> create there.
+Requests fetch recent speedtest results and nothing else. If you never
+configure a server, the app makes no network requests at all and shows sample
+data.</p>
+
+<h2>Data sharing</h2>
+<p>None. There is no third party to share with.</p>
+
+<h2>Data retention and deletion</h2>
+<p>Uninstalling the app removes everything it stored. To revoke the app’s
+access to your server, delete its API token in Speedtest Tracker
+(Settings → API Tokens).</p>
+
+<h2>Children’s privacy</h2>
+<p>The app is not directed at children and collects no data from anyone,
+children included.</p>
+
+<h2>Changes to this policy</h2>
+<p>If a future version of the app changes any of the above, this page and its
+“Last updated” date will change with it.</p>
+</body>
+</html>
